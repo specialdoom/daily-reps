@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>chip-overflow</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 2rem; }
+      #resizer { resize: horizontal; overflow: auto; width: 420px; min-width: 80px; max-width: 100%; border: 1px dashed #999; padding: .5rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Tags</h1>
+    <p>Drag the bottom-right corner of the box to resize it.</p>
+    <div id="resizer">
+      <chip-row id="row"></chip-row>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

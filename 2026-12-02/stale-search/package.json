@@ -1,0 +1,13 @@
+{
+  "name": "stale-search",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --experimental-strip-types src/repro.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "typescript": "5.9.3"
+  }
+}

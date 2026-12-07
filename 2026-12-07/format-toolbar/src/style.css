@@ -1,0 +1,7 @@
+body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem; }
+main { display: grid; gap: .5rem; max-width: 32rem; }
+.toolbar { display: flex; gap: .25rem; padding: .25rem; border: 1px solid #aaa; border-radius: .5rem; }
+.toolbar button { padding: .4rem .7rem; border: 1px solid transparent; border-radius: .35rem; background: #f3f3f3; }
+.toolbar button[aria-pressed="true"] { background: #1f4fd8; color: #fff; }
+.toolbar button:disabled { opacity: .5; }
+.toolbar button:focus-visible { outline: 3px solid #f5a000; outline-offset: 2px; }

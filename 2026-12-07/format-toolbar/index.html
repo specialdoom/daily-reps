@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Format toolbar</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Note editor</h1>
+      <label for="title">Title</label>
+      <input id="title" type="text" value="Release notes" />
+
+      <!-- TODO: make this toolbar a single tab stop (roving tabindex) -->
+      <div class="toolbar" role="toolbar" aria-label="Text formatting" x-data="toolbar">
+        <button type="button" aria-pressed="false" x-on:click="toggle($el)">Bold</button>
+        <button type="button" aria-pressed="false" x-on:click="toggle($el)">Italic</button>
+        <button type="button" aria-pressed="false" x-on:click="toggle($el)">Underline</button>
+        <button type="button" aria-pressed="false" disabled>Strike</button>
+        <button type="button" aria-pressed="false" x-on:click="toggle($el)">Code</button>
+      </div>
+
+      <label for="body">Body</label>
+      <textarea id="body" rows="5">Ship it.</textarea>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

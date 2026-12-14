@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel worker</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem; }
+      canvas { width: 256px; height: 256px; border: 1px solid #999; display: block; margin: 1rem 0; image-rendering: pixelated; }
+      button { font: inherit; padding: .4rem .8rem; }
+      pre { background: #f3f3f3; padding: .75rem; max-width: 40rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Invert in a worker</h1>
+    <button id="invert">Invert</button>
+    <button id="burst">Click 5× fast</button>
+    <canvas id="canvas" width="1024" height="1024"></canvas>
+    <pre id="stats" aria-live="polite">–</pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

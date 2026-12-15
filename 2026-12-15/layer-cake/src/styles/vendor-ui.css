@@ -1,0 +1,31 @@
+/* Pretend this file comes from node_modules/some-ui-kit. You may NOT edit it. */
+.ui-btn {
+  font: 600 14px/1 system-ui, sans-serif;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.ui-btn.ui-btn--primary {
+  background: #2563eb;
+  color: #fff;
+}
+.ui-btn.ui-btn--primary:hover {
+  background: #1d4ed8;
+}
+.ui-card {
+  background: #fff;
+  border: 1px solid #d4d4d8;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 320px;
+}
+.ui-card .ui-card__title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: #18181b;
+}
+.ui-btn[disabled] {
+  opacity: 0.4 !important;
+  cursor: not-allowed;
+}

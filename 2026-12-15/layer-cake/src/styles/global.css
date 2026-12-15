@@ -1,0 +1,8 @@
+/* Loaded once from the page. */
+@import "./vendor-ui.css";
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+  background: #f4f4f5;
+}

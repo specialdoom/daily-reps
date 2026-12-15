@@ -1,0 +1,32 @@
+---
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<div class="ui-card promo">
+  <h2 class="ui-card__title">{title}</h2>
+  <slot />
+  <p>
+    <button class="ui-btn ui-btn--primary buy">Buy now</button>
+    <button class="ui-btn ui-btn--primary buy" disabled>Sold out</button>
+  </p>
+</div>
+
+<style>
+  /* Today these lose to the vendor CSS, so the authors reached for hacks. */
+  .promo {
+    background: #fef3c7 !important;
+    border-color: #f59e0b !important;
+  }
+  .promo .ui-card__title {
+    color: #92400e;
+  }
+  .buy.ui-btn.ui-btn--primary {
+    background: #b45309;
+  }
+  .buy.ui-btn.ui-btn--primary:hover {
+    background: #92400e;
+  }
+</style>
